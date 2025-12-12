@@ -1,0 +1,1 @@
+My solutions in Dart to the Advent of Code 2025.

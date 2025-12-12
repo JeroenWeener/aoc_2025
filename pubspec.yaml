@@ -1,0 +1,9 @@
+name: aoc_2025
+description: My solutions to the Advent of Code 2025.
+version: 1.0.0
+
+environment:
+  sdk: ^3.6.0
+
+dev_dependencies:
+  lints: ^5.0.0
